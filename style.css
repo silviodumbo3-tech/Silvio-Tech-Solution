@@ -104,4 +104,12 @@ footer p {
     height: auto;
     display: block;
     margin: 15px auto;
+}.trabalho img {
+    width: 100%;
+    max-width: 300px;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    margin: 15px auto;
+    border-radius: 12px;
 }
